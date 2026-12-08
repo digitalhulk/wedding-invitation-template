@@ -34,7 +34,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 /* envelope: first screen, tap to open */
 body.sealed{overflow:hidden}
 #env{position:fixed;inset:0;z-index:20;border:0;padding:20px;cursor:pointer;font:inherit;color:var(--maroon);
- background:url(art/hero.jpg) center/cover,var(--cream);display:grid;place-content:center;justify-items:center;gap:26px;transition:opacity .7s 1s}
+ background:radial-gradient(120% 85% at 50% 0,#e7efdd,transparent 58%),linear-gradient(180deg,#FAF5EA,#F3E8D0);display:grid;place-content:center;justify-items:center;gap:26px;transition:opacity .7s 1s}
 #env .e{position:relative;width:min(82vw,400px);aspect-ratio:10/7;border-radius:10px;background:#C5D5B5;
  box-shadow:0 26px 44px -22px #0009,inset 0 0 0 1px #ffffff66;perspective:900px;transition:transform .9s .5s}
 #env .e:before{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(to top right,#B6C8A4 49.6%,#0000 50%) left/50.2% 100% no-repeat,linear-gradient(to top left,#B6C8A4 49.6%,#0000 50%) right/50.2% 100% no-repeat}
@@ -52,7 +52,7 @@ body.sealed{overflow:hidden}
 
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:70px;padding-bottom:40px;
- background:url(art/hero.jpg) center/cover,var(--cream)}
+ background:radial-gradient(120% 70% at 50% 0,#e7efdd,transparent 60%),linear-gradient(180deg,#FAF5EA 0,#F6ECD6 60%,#EFE3C8)}
 .leaf{position:absolute;width:min(40vw,250px);pointer-events:none}
 .leaf.tl{top:0;left:0}.leaf.tr{top:0;right:0;transform:scaleX(-1)}
 .leaf.bl{bottom:60px;left:0;transform:scaleY(-1)}.leaf.br{bottom:60px;right:0;transform:scale(-1)}
@@ -153,7 +153,7 @@ body{background-image:radial-gradient(#c9a15a22 1.2px,transparent 1.6px);backgro
 .orn:before,.orn:after{width:84px;background:linear-gradient(90deg,transparent,currentColor)}
 .orn:after{transform:scaleX(-1)}
 section.floral:before{content:"";position:absolute;inset:0 0 auto 0;height:min(78vw,480px);pointer-events:none;
- background:url(art/floral-top.jpg) top center/100% auto no-repeat;-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent)}
+ background:linear-gradient(180deg,#dce8d3,transparent);-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent)}
 section.floral>*{position:relative}
 .frame{position:relative;max-width:620px;margin:0 auto;padding:54px 30px;background:#ffffff66;border:1px solid var(--gold);border-radius:6px;outline:1px solid var(--gold);outline-offset:8px;box-shadow:0 18px 34px -26px #0007}
 .frame:before,.frame:after{content:"❦";position:absolute;left:50%;transform:translateX(-50%);color:var(--gold);font-size:26px;background:var(--sage);padding:0 14px;line-height:1}
@@ -260,38 +260,38 @@ section.floral>*{position:relative}
           <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
         <div class="day"><b>10-11</b><span>Jan</span></div>
       </article>
-      <article class="card reveal" style="--bg:url(art/haldi-bg.jpg);--a:#FFD76A">
+      <article class="card reveal" style="--bg:linear-gradient(120deg,#6b4e12,#caa23e);--a:#FFD76A">
         <div><h3>Haldi &amp; Sangeet</h3>
           <p class="q">“Haldi, music, dance and beautiful family moments as we begin the wedding celebrations.”</p>
           <dl><div><dt>Date</dt><dd>10th &amp; 11th January 2027, Sunday &amp; Monday</dd></div>
           <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
-        <img class="art" src="art/haldi.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        
         <div class="day"><b>10-11</b><span>Jan</span></div>
       </article>
-      <article class="card reveal" style="--bg:url(art/mehndi-bg.jpg);--a:#E2B868">
+      <article class="card reveal" style="--bg:linear-gradient(120deg,#234023,#4f7a3a);--a:#CFe9B0">
         <div><h3>Mehendi Ceremony</h3>
           <p class="q">“An evening of intricate mehendi designs, music and joyful celebrations with family and friends.”</p>
           <dl><div><dt>Date</dt><dd>12th January 2027, Tuesday</dd></div>
           <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
-        <img class="art" src="art/mehndi.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        
         <div class="day"><b>12</b><span>Jan</span></div>
       </article>
-      <article class="card reveal" style="--bg:url(art/wedding-bg.jpg);--a:#FF8FC0">
+      <article class="card reveal" style="--bg:linear-gradient(120deg,#5c2340,#a65b86);--a:#FF8FC0">
         <div><h3>Wedding Ceremony</h3>
           <p class="q">“With the blessings of God and our loved ones, we invite you to witness us exchange our vows and begin a new journey together.”</p>
           <dl><div><dt>Date</dt><dd>13th January 2027, Wednesday</dd></div>
           <div><dt>Time</dt><dd>4:00 PM</dd></div>
           <div><dt>Venue</dt><dd>St. Thomas Church, Carter Road, Bandra West, Mumbai</dd></div></dl></div>
-        <img class="art" src="art/wedding.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        
         <div class="day"><b>13</b><span>Jan</span></div>
       </article>
-      <article class="card reveal" style="--bg:url(art/sangeet-bg.jpg);--a:#E2B868">
+      <article class="card reveal" style="--bg:linear-gradient(120deg,#3a2a12,#7a5a24);--a:#E2B868">
         <div><h3>Cake Ceremony &amp; Dinner</h3>
           <p class="q">“Stay and celebrate with us after the service, with cake, dinner and unforgettable memories.”</p>
           <dl><div><dt>Date</dt><dd>13th January 2027, Wednesday</dd></div>
           <div><dt>Time</dt><dd>Cake Ceremony 7:00 PM · Dinner 8:00 PM</dd></div>
           <div><dt>Venue</dt><dd>Grand Celebration Banquet Hall, Hill Road, Bandra West, Mumbai 400050</dd></div></dl></div>
-        <img class="art" src="art/sangeet.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        
         <div class="day"><b>13</b><span>Jan</span></div>
       </article>
     </div>

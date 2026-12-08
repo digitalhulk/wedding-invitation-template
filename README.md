@@ -24,7 +24,7 @@ Then open http://127.0.0.1:8000/ — the music button only appears when `music.m
 
 ## Images
 
-`art/` holds the floral backgrounds and the couple illustrations used on the event cards. Replace them with your own artwork of the same names, or point the `src` / `url(...)` references at new files. Each couple image retries once and then hides itself if it fails to load, so a missing one never breaks the layout.
+This template ships with **no image files** — all backgrounds are pure CSS gradients, so it's fully self-contained and free to reuse. To use your own photos instead, add them to an `art/` folder and point the `#env` / `.hero` `background`, each event card's `--bg`, and `section.floral:before` at your files. You can also drop a couple illustration into each card with an `<img class="art" ...>` (the card then shows the picture in place of the big date numeral).
 
 ## Music
 
@@ -32,4 +32,4 @@ Then open http://127.0.0.1:8000/ — the music button only appears when `music.m
 
 ## Deploy
 
-Any static host works (Vercel drop-upload, Netlify, Hostinger File Manager, GitHub Pages). Upload `index.html`, `music.mp3` and the `art/` folder.
+Any static host works (Vercel drop-upload, Netlify, Hostinger File Manager, GitHub Pages). Upload `index.html` and `music.mp3` (plus an `art/` folder only if you add your own images).
