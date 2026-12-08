@@ -6,6 +6,10 @@ A free, elegant, **single-page wedding invitation website** — one plain `index
 ![no build](https://img.shields.io/badge/build-none-blue)
 ![mobile friendly](https://img.shields.io/badge/mobile-friendly-ff69b4)
 
+**🔗 Live demo → https://digitalhulk.github.io/wedding-invitation-template/**
+
+![Wedding invitation envelope](screenshots/envelope.jpg)
+
 > All names, dates, venues and phone numbers are **dummy sample data** (Salman & Aishwarya, Mumbai). Replace them with the real details before you share.
 
 ## ✨ Features
@@ -19,9 +23,13 @@ A free, elegant, **single-page wedding invitation website** — one plain `index
 - 📱 **Mobile-first**, responsive, and respects `prefers-reduced-motion`
 - ⚡ **Zero dependencies** — no framework, no build, just open the file
 
-## 🔗 Live demo
+## 🖼️ Screenshots
 
-A live demo link will be added here. _(Deploy it yourself in seconds — see below.)_
+| Invitation | Events |
+|---|---|
+| ![Hero](screenshots/hero.jpg) | ![Event cards](screenshots/events.jpg) |
+
+👉 **[Open the live demo](https://digitalhulk.github.io/wedding-invitation-template/)**
 
 ## 🚀 Quick start
 
