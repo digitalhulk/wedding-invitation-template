@@ -1,35 +1,75 @@
-# Wedding Invitation — single-page template
+# 💍 Wedding Invitation Website Template
 
-A one-page, mobile-friendly wedding invitation website. One plain `index.html` (inline CSS + JS, no build step). Opens with a tap-to-open envelope, background music, a scratch-to-reveal date card, animated event cards, Google Maps, call buttons and a WhatsApp credit link.
+A free, elegant, **single-page wedding invitation website** — one plain `index.html` with inline CSS + JavaScript and **no build step**. Open an envelope, play music, scratch to reveal the date, scroll through animated event cards, and let guests get directions and RSVP. Works great as a **digital wedding card / save-the-date** you can share on WhatsApp.
 
-All names, dates, addresses and phone numbers in this repo are **dummy sample data** (Salman & Aishwarya, Mumbai). Replace them with the real details before using.
+![license](https://img.shields.io/badge/license-MIT-green)
+![no build](https://img.shields.io/badge/build-none-blue)
+![mobile friendly](https://img.shields.io/badge/mobile-friendly-ff69b4)
 
-## Preview locally
+> All names, dates, venues and phone numbers are **dummy sample data** (Salman & Aishwarya, Mumbai). Replace them with the real details before you share.
 
-```
+## ✨ Features
+
+- 💌 **Tap-to-open envelope** intro animation
+- 🎵 **Background music** (starts on first tap; royalty-free Canon in D)
+- 🪙 **Scratch-to-reveal** save-the-date card
+- 🗓️ **Animated event cards** that replay as you scroll (Haldi, Mehendi, Wedding, Reception…)
+- 📍 **Google Maps** embeds + one-tap **Get directions**
+- 📞 **Call buttons** and a **WhatsApp** credit/booking link
+- 📱 **Mobile-first**, responsive, and respects `prefers-reduced-motion`
+- ⚡ **Zero dependencies** — no framework, no build, just open the file
+
+## 🔗 Live demo
+
+A live demo link will be added here. _(Deploy it yourself in seconds — see below.)_
+
+## 🚀 Quick start
+
+```bash
+# clone
+git clone https://github.com/digitalhulk/wedding-invitation-template.git
+cd wedding-invitation-template
+
+# preview locally (either one)
+npm start              # uses: npx serve .
 python -m http.server 8000
 ```
 
-Then open http://127.0.0.1:8000/ — the music button only appears when `music.mp3` is present next to `index.html`.
+Then open `http://127.0.0.1:8000/`. The music button only appears when `music.mp3` is present next to `index.html`.
 
-## What to change (all in `index.html`)
+## 📝 Customise (everything is in `index.html`)
 
-- **Names** — `<title>`, the `og:` meta tags, the envelope (`#env`), the two `<h1>` in `.hero`, the `.medal`, `.end` heading and `#...` hashtag.
-- **Parents / family** — `.hero .par` lines and the `.box` in the family section.
-- **Dates & times** — the scratch card and each `.card` in `#events`.
-- **Venues & maps** — the `.venue` blocks: text, the `maps.google.com/maps?q=...` iframe and the `maps/dir/?...destination=...` button.
-- **Phone numbers** — the `.tel` links near the bottom.
-- **Credit** — the footer `.credit`: point the `wa.me/` link to the card maker's WhatsApp number.
-- **Link preview image** — add a 1200×630 `cover.jpg` and fill in the `og:image` meta (there's a comment where it goes).
+| What | Where |
+|------|-------|
+| Names | `<title>`, the `og:` meta tags, the envelope (`#env`), the two `.hero` `<h1>`, the `.medal`, the `.end` heading and the hashtag |
+| Parents / family | `.hero .par` lines and the `.box` in the family section |
+| Dates & times | the scratch card and each `.card` in `#events` |
+| Venues & maps | each `.venue` block: text, the `maps?q=...` iframe and the `maps/dir/?...destination=...` button |
+| Phone numbers | the `.tel` links near the bottom |
+| Credit / booking | the footer `.credit` — point the `wa.me/` link to your WhatsApp |
+| Link preview image | add a 1200×630 `cover.jpg` and fill in the `og:image` meta (there's a comment where it goes) |
 
-## Images
+## 🖼️ Images & music
 
-This template ships with **no image files** — all backgrounds are pure CSS gradients, so it's fully self-contained and free to reuse. To use your own photos instead, add them to an `art/` folder and point the `#env` / `.hero` `background`, each event card's `--bg`, and `section.floral:before` at your files. You can also drop a couple illustration into each card with an `<img class="art" ...>` (the card then shows the picture in place of the big date numeral).
+This template ships with **no image files** — every background is a pure CSS gradient, so it's fully self-contained and free to reuse. Want photos? Add an `art/` folder and point the `#env` / `.hero` `background`, each card's `--bg` and `section.floral:before` at your files.
 
-## Music
+`music.mp3` is **"Canon in D Major" by Kevin MacLeod** (incompetech.com), licensed **CC BY 3.0** — keep the footer credit if you keep the track, or drop in your own `music.mp3`.
 
-`music.mp3` is **"Canon in D Major" by Kevin MacLeod** (incompetech.com), licensed under **CC BY 3.0** — keep the credit line in the footer if you keep this track, or swap in your own file named `music.mp3`.
+## 📁 Project structure
 
-## Deploy
+```
+wedding-invitation-template/
+├── index.html      # the whole site (HTML + CSS + JS)
+├── music.mp3       # background music (CC BY 3.0)
+├── package.json
+├── LICENSE
+└── README.md
+```
 
-Any static host works (Vercel drop-upload, Netlify, Hostinger File Manager, GitHub Pages). Upload `index.html` and `music.mp3` (plus an `art/` folder only if you add your own images).
+## 🌐 Deploy
+
+Any static host works — **Vercel**, **Netlify**, **GitHub Pages**, **Cloudflare Pages** or any shared hosting. Just upload `index.html` and `music.mp3` (plus an `art/` folder only if you add images).
+
+## 📄 License
+
+[MIT](LICENSE) — free for personal and commercial use. The bundled music is CC BY 3.0 (keep its credit). Not affiliated with any real person named in the sample data.

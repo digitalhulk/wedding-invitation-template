@@ -1,0 +1,32 @@
+{
+  "name": "wedding-invitation-template",
+  "version": "1.0.0",
+  "description": "Free single-page wedding invitation website template — animated, mobile-friendly, no build step. Open-envelope intro, background music, scratch-to-reveal date, event cards, RSVP maps.",
+  "keywords": [
+    "wedding",
+    "wedding-invitation",
+    "wedding-website",
+    "wedding-card",
+    "invitation-template",
+    "save-the-date",
+    "rsvp",
+    "digital-invitation",
+    "html-template",
+    "css-animation",
+    "static-site"
+  ],
+  "homepage": "https://github.com/digitalhulk/wedding-invitation-template#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/digitalhulk/wedding-invitation-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/digitalhulk/wedding-invitation-template/issues"
+  },
+  "license": "MIT",
+  "author": "digitalhulk",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "preview": "python -m http.server 8000"
+  }
+}
