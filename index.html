@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salman & Aishwarya Wedding Invitation</title>
+<meta name="description" content="Wedding Invitation of Aishwarya Rai and Salman Khan, 13th January 2027, Mumbai.">
+<meta property="og:title" content="Salman & Aishwarya Wedding Invitation">
+<meta property="og:description" content="Wednesday, 13th January 2027 · St. Thomas Church, Bandra West, Mumbai">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://your-domain.example/">
+<!-- og:image: add a 1200x630 cover image (e.g. a screenshot of the envelope) and put its full https URL here for the WhatsApp/link preview -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF5EA;--sage:#DCE8D3;--maroon:#8D2342;--gold:#C9A15A;--text:#6B5A51;--brown:#3B291F}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Playfair Display",Georgia,serif;color:var(--text);background:var(--cream);font-size:18px;line-height:1.65;text-align:center;overflow-x:hidden;font-variant-numeric:lining-nums}
+section{padding:96px 24px;position:relative}
+.wrap{max-width:860px;margin:0 auto}
+.narrow{max-width:560px;margin:0 auto}
+.script{font-family:"Great Vibes",cursive;color:var(--maroon);font-weight:400;line-height:1.15;font-size:clamp(44px,8.5vw,66px)}
+.caps{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--maroon);font-weight:700}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--gold);margin:18px auto;font-size:16px}
+.orn:before,.orn:after{content:"";width:26px;height:1px;background:currentColor}
+.dash{display:flex;align-items:center;justify-content:center;gap:14px;margin:28px auto;font-size:22px}
+.dash:before,.dash:after{content:"";width:80px;border-top:2px dashed #b9ad98}
+.sage{background:var(--sage)}
+a{color:inherit}
+.btn{display:inline-block;margin-top:18px;padding:16px 34px;border-radius:999px;background:var(--maroon);color:#fff;text-decoration:none;font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;box-shadow:0 12px 22px -14px #000}
+a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* envelope: first screen, tap to open */
+body.sealed{overflow:hidden}
+#env{position:fixed;inset:0;z-index:20;border:0;padding:20px;cursor:pointer;font:inherit;color:var(--maroon);
+ background:url(art/hero.jpg) center/cover,var(--cream);display:grid;place-content:center;justify-items:center;gap:26px;transition:opacity .7s 1s}
+#env .e{position:relative;width:min(82vw,400px);aspect-ratio:10/7;border-radius:10px;background:#C5D5B5;
+ box-shadow:0 26px 44px -22px #0009,inset 0 0 0 1px #ffffff66;perspective:900px;transition:transform .9s .5s}
+#env .e:before{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(to top right,#B6C8A4 49.6%,#0000 50%) left/50.2% 100% no-repeat,linear-gradient(to top left,#B6C8A4 49.6%,#0000 50%) right/50.2% 100% no-repeat}
+#env .flap{position:absolute;inset:0 0 auto 0;height:62%;background:#A9BD95;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;filter:drop-shadow(0 3px 3px #0003)}
+#env .seal{position:absolute;left:50%;top:58%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-content:center;
+ background:radial-gradient(circle at 35% 30%,#E8CB85,#B8914A);color:#fff;font-size:clamp(15px,4.6vw,22px);letter-spacing:.06em;box-shadow:0 4px 10px #0005,inset 0 0 0 3px #ffffff40;transition:opacity .4s}
+#env .who{font-family:"Great Vibes",cursive;font-size:clamp(40px,11vw,58px);line-height:1}
+#env .tap{font-size:13px;letter-spacing:.3em;font-weight:700;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{opacity:.35}}
+#env.open{opacity:0;pointer-events:none}
+#env.open .flap{transform:rotateX(180deg)}
+#env.open .seal{opacity:0}
+#env.open .e{transform:translateY(40px) scale(.92)}
+@media (prefers-reduced-motion:reduce){#env,#env *{transition:none!important;animation:none!important}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:70px;padding-bottom:40px;
+ background:url(art/hero.jpg) center/cover,var(--cream)}
+.leaf{position:absolute;width:min(40vw,250px);pointer-events:none}
+.leaf.tl{top:0;left:0}.leaf.tr{top:0;right:0;transform:scaleX(-1)}
+.leaf.bl{bottom:60px;left:0;transform:scaleY(-1)}.leaf.br{bottom:60px;right:0;transform:scale(-1)}
+.cross{width:54px;height:80px;margin:0 auto 18px;color:var(--gold);filter:drop-shadow(0 3px 4px #c9a15a55)}
+.hero .bless{font-size:clamp(18px,3.6vw,22px);letter-spacing:.14em;color:var(--maroon)}
+.hero .invite{font-size:clamp(18px,3.6vw,21px);color:var(--maroon);max-width:580px;margin:34px auto 30px}
+.hero h1{font-size:clamp(54px,13vw,104px);font-weight:500;color:var(--maroon);line-height:1.12;letter-spacing:.01em;text-shadow:0 4px 12px #8d234222}
+.hero .par{font-size:clamp(13px,2.9vw,16px);letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin-top:12px;line-height:1.7}
+.hero .with{font-family:"Great Vibes",cursive;font-size:34px;color:var(--maroon);margin:8px 0 4px}
+.scroll{margin-top:56px;font-size:12px;letter-spacing:.3em;color:#9a8f84}
+
+/* scratch */
+.scratch{position:relative;width:min(100%,510px);aspect-ratio:2/1;margin:0 auto;border-radius:14px;overflow:hidden;background:#fff;
+ display:grid;place-content:center;box-shadow:0 16px 30px -18px #0008}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .6s}
+.scratch .script{font-size:clamp(38px,8vw,52px)}
+.scratch .d{font-size:clamp(20px,4.4vw,26px);color:var(--text);font-weight:500}
+
+/* events */
+.cards{display:grid;gap:36px;margin-top:44px;text-align:left}
+.card{border-radius:28px;padding:56px 56px 52px;color:#fff;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;overflow:hidden;
+ background:var(--g,linear-gradient(90deg,#000000cc,#00000088 55%,#00000022)),var(--bg) center/cover;box-shadow:0 26px 40px -26px #000c;border-bottom:2px solid #ffffff55;position:relative}
+.card:after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;border:1px solid #ffffff14;box-shadow:0 0 0 26px #ffffff08,0 0 0 60px #ffffff05;pointer-events:none}
+.card h3{font-family:"Great Vibes",cursive;font-weight:400;font-size:clamp(40px,7.5vw,54px);line-height:1.1;margin-bottom:14px}
+.card .q{font-style:italic;font-size:17px;max-width:370px;margin-bottom:20px}
+.card .q:after{content:"";display:block;width:48px;height:1px;background:#ffffff66;margin-top:22px}
+.card dl{display:grid;gap:14px}
+.card dt{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--a);font-weight:700}
+.card dd{margin:0;font-size:18px;font-weight:500}
+.card .art{width:min(36vw,250px);align-self:end;margin-bottom:-52px;position:relative;z-index:1}
+.card .day{text-align:center;padding-left:24px;border-left:1px solid #ffffff33;position:relative;z-index:1}
+.card .day b{display:block;font-size:clamp(46px,10vw,76px);font-weight:500;line-height:1;color:var(--a)}
+.card .day span{font-size:13px;letter-spacing:.26em;text-transform:uppercase}
+.card:has(.art) .day{display:none}
+
+/* family */
+.box{border:1.5px solid var(--gold);border-radius:30px;padding:52px 24px 44px;margin:46px auto 0;max-width:580px;position:relative}
+.box:before{content:"✿";position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--cream);color:var(--gold);padding:2px 20px;border-radius:4px}
+.box p{font-size:20px;margin-top:26px}
+.box p small{display:block;font-size:18px}
+
+/* venue */
+.venue{margin-top:54px}
+.venue h3{font-size:24px;color:var(--maroon);font-weight:700}
+.venue p{font-size:19px}
+iframe{width:100%;max-width:760px;height:340px;border:0;border-radius:26px;margin:24px 0 6px;background:#cfdcc5;box-shadow:0 16px 30px -22px #000}
+
+/* invitation from */
+.tel{display:inline-block;margin:8px 8px 0;padding:10px 20px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;color:var(--maroon);font-weight:700;letter-spacing:.04em;background:#fff8}
+
+/* closing */
+.end{background:var(--brown);color:#FAF5EA;padding:110px 24px}
+.end .caps,.end .tag{color:var(--gold)}
+.end h2{font-size:clamp(28px,6vw,36px);font-weight:400;letter-spacing:.14em;margin-top:18px}
+.end .dt{letter-spacing:.24em;font-size:17px;margin-top:8px}
+.end .tag{font-size:13px;letter-spacing:.24em;font-weight:700;margin-top:10px}
+.credit{margin-top:46px;font-size:14px;letter-spacing:.04em;opacity:.85}.credit a{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* music */
+#music{position:fixed;right:18px;bottom:18px;z-index:10;width:64px;height:64px;border-radius:50%;border:0;cursor:pointer;color:#fff;font-size:26px;
+ background:linear-gradient(135deg,#ec4899,#be185d);box-shadow:0 0 0 6px #ec489933,0 10px 22px -8px #000}
+#music.on{animation:pulse 2s infinite}
+#music[hidden]{display:none}
+@keyframes pulse{50%{box-shadow:0 0 0 13px #ec489915,0 10px 22px -8px #000}}
+
+/* falling flowers and butterflies */
+.fall{position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden}
+.fall i{position:absolute;top:-40px;font-style:normal;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,112vh) rotate(360deg)}}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fall{display:none}.reveal{opacity:1;transform:none;transition:none}#music.on{animation:none}}
+@media (max-width:640px){
+  section{padding:72px 20px}
+  .card{padding:36px 26px 34px;grid-template-columns:1fr;border-radius:22px}
+  .card .art{justify-self:center;width:min(62vw,250px);margin-bottom:-34px}
+  .card .day{display:none}
+  .dash:before,.dash:after{width:52px}
+  iframe{height:290px}
+  body{font-size:17px}
+  .hero{padding-bottom:42vw;justify-content:flex-start}
+  .hero h1{font-size:clamp(34px,11vw,60px)}
+  .scroll{margin-top:30px}
+  .card{--g:linear-gradient(180deg,#000000cc,#00000099 55%,#00000033)}
+  .card dd{font-size:17px}
+  .box p{font-size:18px}.box p small{font-size:16px}
+  .venue h3{font-size:21px}.venue p{font-size:17px}
+  .btn{padding:15px 28px}
+  .tel{display:block;max-width:260px;margin:10px auto 0;padding:13px 20px;font-size:19px}
+  #music{width:52px;height:52px;font-size:21px;right:12px;bottom:12px}
+}
+
+/* extra decoration */
+body{background-image:radial-gradient(#c9a15a22 1.2px,transparent 1.6px);background-size:26px 26px}
+.sage{background-image:radial-gradient(#ffffff55 1.2px,transparent 1.6px);background-size:26px 26px}
+.orn{font-size:18px;gap:14px}
+.orn:before,.orn:after{width:84px;background:linear-gradient(90deg,transparent,currentColor)}
+.orn:after{transform:scaleX(-1)}
+section.floral:before{content:"";position:absolute;inset:0 0 auto 0;height:min(78vw,480px);pointer-events:none;
+ background:url(art/floral-top.jpg) top center/100% auto no-repeat;-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent)}
+section.floral>*{position:relative}
+.frame{position:relative;max-width:620px;margin:0 auto;padding:54px 30px;background:#ffffff66;border:1px solid var(--gold);border-radius:6px;outline:1px solid var(--gold);outline-offset:8px;box-shadow:0 18px 34px -26px #0007}
+.frame:before,.frame:after{content:"❦";position:absolute;left:50%;transform:translateX(-50%);color:var(--gold);font-size:26px;background:var(--sage);padding:0 14px;line-height:1}
+.frame:before{top:-14px}.frame:after{bottom:-14px;transform:translateX(-50%) rotate(180deg)}
+.card:before{content:"";position:absolute;inset:12px;border:1px solid #e9c98755;border-radius:20px;pointer-events:none;z-index:1}
+.scratch{outline:1px solid var(--gold);outline-offset:8px}
+.hint{font-style:italic;font-size:16px;margin-top:26px}
+.box{background:#ffffffaa;box-shadow:0 18px 34px -26px #0007;outline:1px solid #c9a15a66;outline-offset:8px}
+.medal{width:134px;height:134px;white-space:nowrap;line-height:1;padding-top:6px;margin:0 auto 26px;border-radius:50%;display:grid;place-content:center;border:1px solid var(--gold);outline:1px solid #c9a15a88;outline-offset:7px;
+ font-family:"Great Vibes",cursive;font-size:32px;color:var(--gold)}
+.end{background-image:radial-gradient(#c9a15a18 1.2px,transparent 1.6px);background-size:26px 26px}
+.venue{background:#ffffff66;border-radius:30px;padding:34px 18px 38px;box-shadow:0 18px 34px -28px #0007}
+
+/* music button: note icon with a small play/pause badge */
+#music{display:grid;place-content:center;padding:0}
+#music svg.note{width:28px;height:28px}
+#music .st{position:absolute;right:-2px;bottom:-2px;width:24px;height:24px;border-radius:50%;background:#fff;display:grid;place-content:center;box-shadow:0 2px 6px #0005}
+#music .st svg{width:12px;height:12px;fill:#be185d}
+#music .pause,#music.on .play{display:none}
+#music.on .pause{display:block}
+@media (max-width:640px){#music svg.note{width:23px;height:23px}#music .st{width:20px;height:20px}#music .st svg{width:10px;height:10px}}
+
+/* parents names a little bolder */
+.box p{font-weight:600;color:#4f4039}
+.box p small{font-weight:400;color:var(--text)}
+.box p.caps{color:var(--maroon);font-weight:700}
+
+/* event cards: rise in, couple slides in and then floats gently; replays each time a card comes back into view */
+.card.reveal{transform:translateY(40px) scale(.96);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.card.reveal.in{transform:none}
+.card h3,.card .q,.card dl{opacity:0;transform:translateX(-26px);transition:opacity .7s,transform .7s}
+.card .art{opacity:0;transform:translateX(46px);transition:opacity .9s .45s,transform .9s .45s}
+.card.in h3,.card.in .q,.card.in dl,.card.in .art{opacity:1;transform:none}
+.card.in h3{transition-delay:.25s}.card.in .q{transition-delay:.4s}.card.in dl{transition-delay:.55s}
+.card.in .art{animation:floaty 5s ease-in-out 1.6s infinite}
+@keyframes floaty{50%{translate:0 -8px}}
+@media (prefers-reduced-motion:reduce){.card.reveal,.card h3,.card .q,.card dl,.card .art{opacity:1;transform:none;transition:none;animation:none}}
+</style>
+</head>
+<body class="sealed">
+
+<button id="env" aria-label="Open the wedding invitation of Salman and Aishwarya">
+  <span class="who">Salman &amp; Aishwarya</span>
+  <span class="e"><span class="flap"></span><span class="seal">S &amp; A</span></span>
+  <span class="tap">TAP TO OPEN</span>
+</button>
+<div class="fall" aria-hidden="true"></div>
+<audio id="bgm" src="music.mp3" loop preload="none"></audio>
+<button id="music" hidden aria-label="Play music" aria-pressed="false">
+  <svg class="note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+  <span class="st" aria-hidden="true"><svg class="play" viewBox="0 0 12 12"><path d="M3.5 2v8l6.5-4z"/></svg><svg class="pause" viewBox="0 0 12 12"><path d="M2.5 2h2.6v8H2.5zM6.9 2h2.6v8H6.9z"/></svg></span>
+</button>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="leaf" viewBox="0 0 250 250">
+    <g fill="#5F7F3F"><path d="M0 0C70 8 120 40 150 95C95 80 40 55 0 20Z" opacity=".85"/><path d="M0 30C50 55 85 95 95 160C55 130 20 95 0 60Z" opacity=".7"/><path d="M40 0C110 0 170 20 215 60C160 55 95 40 40 12Z" opacity=".6"/></g>
+    <g fill="#2F5D2E"><path d="M0 70C30 100 45 140 40 200C18 165 4 130 0 100Z" opacity=".75"/><path d="M110 0C160 0 205 12 245 35C200 34 150 24 110 8Z" opacity=".7"/></g>
+    <g fill="#F7F1E3" stroke="#D9CBB0"><circle cx="58" cy="58" r="15"/><circle cx="78" cy="42" r="11"/><circle cx="40" cy="82" r="10"/></g>
+    <g fill="#E7C873"><circle cx="58" cy="58" r="4"/><circle cx="78" cy="42" r="3"/><circle cx="40" cy="82" r="3"/></g>
+  </symbol>
+</svg>
+
+<section class="hero">
+  <div class="wrap">
+    <svg class="cross" viewBox="0 0 54 80" fill="currentColor" aria-hidden="true"><rect x="23" y="0" width="8" height="80" rx="3"/><rect x="5" y="20" width="44" height="8" rx="3"/></svg>
+    <p class="bless">With the Blessings of God</p>
+    <p class="invite">We cordially request your prayers and presence at the marriage of our daughter</p>
+    <h1>Aishwarya Rai</h1>
+    <p class="par">D/O Mrs. Sunita Rai<br>&amp; Mr. Rajesh Rai</p>
+    <p class="with">with</p>
+    <h1>Salman Khan</h1>
+    <p class="par">S/O Mrs. Nirmala Khan<br>&amp; Mr. Mahesh Khan</p>
+    <p class="scroll">SCROLL DOWN<br>↓</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="dash">🌼</div>
+  <div class="scratch">
+    <div><p class="script">Save the Date</p><p class="d">January 13, 2027</p><p class="d" style="font-size:.95em">(Wednesday)</p></div>
+    <canvas id="scratch" aria-label="Scratch to reveal the wedding date"></canvas>
+  </div>
+  <div class="dash">🌼</div>
+  <p class="hint">Scratch the golden card to reveal our wedding date</p>
+</section>
+
+<section class="sage reveal">
+  <div class="frame">
+    <p style="font-style:italic;font-size:clamp(20px,4.4vw,25px)">“So they are no longer two, but one. Therefore what God has joined together, let man not separate.”</p>
+    <p class="caps" style="margin-top:18px">Matthew 19:6</p>
+  </div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <div class="orn">✿</div>
+    <h2 class="script">Events Schedule</h2>
+    <div class="orn">✿</div>
+    <div class="cards">
+      <article class="card reveal" style="--bg:linear-gradient(120deg,#2b1d10,#5c4520);--a:#E2B868">
+        <div><h3>Worship</h3>
+          <p class="q">“We begin our celebrations in prayer and thanksgiving. Please join us as we seek God’s blessings.”</p>
+          <dl><div><dt>Date</dt><dd>10th &amp; 11th January 2027, Sunday &amp; Monday</dd></div>
+          <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
+        <div class="day"><b>10-11</b><span>Jan</span></div>
+      </article>
+      <article class="card reveal" style="--bg:url(art/haldi-bg.jpg);--a:#FFD76A">
+        <div><h3>Haldi &amp; Sangeet</h3>
+          <p class="q">“Haldi, music, dance and beautiful family moments as we begin the wedding celebrations.”</p>
+          <dl><div><dt>Date</dt><dd>10th &amp; 11th January 2027, Sunday &amp; Monday</dd></div>
+          <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
+        <img class="art" src="art/haldi.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        <div class="day"><b>10-11</b><span>Jan</span></div>
+      </article>
+      <article class="card reveal" style="--bg:url(art/mehndi-bg.jpg);--a:#E2B868">
+        <div><h3>Mehendi Ceremony</h3>
+          <p class="q">“An evening of intricate mehendi designs, music and joyful celebrations with family and friends.”</p>
+          <dl><div><dt>Date</dt><dd>12th January 2027, Tuesday</dd></div>
+          <div><dt>Venue</dt><dd>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</dd></div></dl></div>
+        <img class="art" src="art/mehndi.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        <div class="day"><b>12</b><span>Jan</span></div>
+      </article>
+      <article class="card reveal" style="--bg:url(art/wedding-bg.jpg);--a:#FF8FC0">
+        <div><h3>Wedding Ceremony</h3>
+          <p class="q">“With the blessings of God and our loved ones, we invite you to witness us exchange our vows and begin a new journey together.”</p>
+          <dl><div><dt>Date</dt><dd>13th January 2027, Wednesday</dd></div>
+          <div><dt>Time</dt><dd>4:00 PM</dd></div>
+          <div><dt>Venue</dt><dd>St. Thomas Church, Carter Road, Bandra West, Mumbai</dd></div></dl></div>
+        <img class="art" src="art/wedding.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        <div class="day"><b>13</b><span>Jan</span></div>
+      </article>
+      <article class="card reveal" style="--bg:url(art/sangeet-bg.jpg);--a:#E2B868">
+        <div><h3>Cake Ceremony &amp; Dinner</h3>
+          <p class="q">“Stay and celebrate with us after the service, with cake, dinner and unforgettable memories.”</p>
+          <dl><div><dt>Date</dt><dd>13th January 2027, Wednesday</dd></div>
+          <div><dt>Time</dt><dd>Cake Ceremony 7:00 PM · Dinner 8:00 PM</dd></div>
+          <div><dt>Venue</dt><dd>Grand Celebration Banquet Hall, Hill Road, Bandra West, Mumbai 400050</dd></div></dl></div>
+        <img class="art" src="art/sangeet.webp" alt="" loading="lazy" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;setTimeout(()=>this.src=this.src.split('?')[0]+'?r=1',1500)}">
+        <div class="day"><b>13</b><span>Jan</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sage reveal">
+  <div class="narrow">
+    <div class="orn">✿</div>
+    <h2 class="script">Awaiting Your Noble Presence</h2>
+    <p style="font-style:italic;font-size:20px;max-width:420px;margin:22px auto 0">Your prayers and presence will make our joy complete. Please join us to celebrate the wedding of Salman &amp; Aishwarya.</p>
+    <div class="orn">✿</div>
+  </div>
+</section>
+
+<section class="reveal floral" style="padding-top:150px">
+  <div class="wrap">
+    <p class="caps">With love</p>
+    <h2 class="script" style="margin-top:8px">The Rai &amp; Khan Families</h2>
+    <div class="box">
+      <p class="caps" style="font-size:13px;margin:0">Awaiting your<br>gracious presence</p>
+      <p>Mrs. Sunita Rai &amp; Mr. Rajesh Rai<small>(Parents of the Bride)</small></p>
+      <p>Mrs. Nirmala Khan &amp; Mr. Mahesh Khan<small>(Parents of the Groom)</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="sage reveal">
+  <div class="wrap">
+    <p class="caps">Venue</p>
+    <h2 class="script" style="margin-top:8px">This is Where We Celebrate</h2>
+    <div class="venue">
+      <h3>Wedding Ceremony · 4:00 PM</h3><p>St. Thomas Church, Carter Road, Bandra West, Mumbai</p>
+      <iframe loading="lazy" title="Map: St. Thomas Church, Bandra West" src="https://maps.google.com/maps?q=St+Thomas+Church+Carter+Road+Bandra+West+Mumbai&output=embed"></iframe><br>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=St+Thomas+Church+Carter+Road+Bandra+West+Mumbai">📍 Get directions</a>
+    </div>
+    <div class="venue">
+      <h3>Cake Ceremony 7:00 PM · Dinner 8:00 PM</h3><p>Grand Celebration Banquet Hall, Hill Road, Bandra West, Mumbai 400050</p>
+      <iframe loading="lazy" title="Map: Grand Celebration Banquet Hall" src="https://maps.google.com/maps?q=Grand+Celebration+Banquet+Hall+Hill+Road+Bandra+West+Mumbai&output=embed"></iframe><br>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Grand+Celebration+Banquet+Hall+Hill+Road+Bandra+West+Mumbai">📍 Get directions</a>
+    </div>
+    <div class="venue">
+      <h3>Pre-Wedding Celebrations · 10th to 12th January</h3><p>Our Residence, 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</p>
+      <iframe loading="lazy" title="Map: Carter Road, Bandra West" src="https://maps.google.com/maps?q=Carter+Road+Bandra+West+Mumbai&output=embed"></iframe><br>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Carter+Road+Bandra+West+Mumbai">📍 Get directions</a>
+    </div>
+  </div>
+</section>
+
+<section class="reveal floral" style="padding-top:150px">
+  <div class="narrow">
+    <p class="caps">A cordial invitation from</p>
+    <p style="font-size:21px;margin-top:16px">123, Rose Villa, Carter Road,<br>Bandra West, Mumbai 400050</p>
+    <p style="margin-top:14px"><a class="tel" href="tel:+919876543210">📞 98765 43210</a><a class="tel" href="tel:+919876543211">📞 98765 43211</a><a class="tel" href="tel:+919876543212">📞 98765 43212</a></p>
+    <div class="orn" style="margin-top:36px">✿</div>
+    <p class="caps">RSVP</p>
+    <p style="font-size:21px;margin-top:8px">All Relatives &amp; Friends</p>
+  </div>
+</section>
+
+<section class="end">
+  <div class="medal">S &amp; A</div>
+  <p class="caps">With love</p>
+  <h2>SALMAN &amp; AISHWARYA</h2>
+  <div class="orn">✿</div>
+  <p class="dt">13TH JANUARY 2027</p>
+  <p class="tag">#SALMANWEDSAISHWARYA</p>
+  <p class="credit">Crafted with 🤍 by <a target="_blank" rel="noopener" href="https://wa.me/910000000000?text=I%20loved%20this%20wedding%20invitation%2C%20I%20would%20like%20one%20too.">Your Name</a></p>
+  <p class="credit" style="margin-top:12px;font-size:12px;opacity:.6">Music: “Canon in D Major” by Kevin MacLeod (incompetech.com), CC BY 3.0</p>
+</section>
+
+<script>
+
+// Scratch card: gold layer on a canvas, erased under the finger; clears itself once ~40% is gone
+const cv = document.getElementById('scratch'), cx = cv.getContext('2d');
+function paint(){
+  cv.width = cv.offsetWidth; cv.height = cv.offsetHeight;
+  const g = cx.createLinearGradient(0,0,cv.width,cv.height);
+  g.addColorStop(0,'#EBD79B'); g.addColorStop(.55,'#E0C27E'); g.addColorStop(1,'#D3A95D');
+  cx.fillStyle = g; cx.fillRect(0,0,cv.width,cv.height);
+  cx.fillStyle = '#6B4E1F'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.font = '700 ' + Math.max(18, cv.width/19) + 'px "Playfair Display", serif';
+  cx.fillText('SCRATCH TO REVEAL', cv.width/2, cv.height/2);
+  cx.globalCompositeOperation = 'destination-out';
+}
+document.fonts.ready.then(paint);
+let down = false, moves = 0;
+function rub(e){
+  if(!down) return;
+  const r = cv.getBoundingClientRect();
+  cx.beginPath(); cx.arc(e.clientX-r.left, e.clientY-r.top, 28, 0, 7); cx.fill();
+  if(++moves % 10) return;
+  const d = cx.getImageData(0,0,cv.width,cv.height).data; let clear = 0;
+  for(let i=3;i<d.length;i+=64) if(!d[i]) clear++;
+  if(clear > d.length/64*.4) open();
+}
+function open(){ cv.style.opacity = 0; cv.style.pointerEvents = 'none' }
+cv.addEventListener('pointerdown', e=>{down=true; cv.setPointerCapture(e.pointerId); rub(e)});
+cv.addEventListener('pointermove', rub);
+cv.addEventListener('pointerup', ()=>down=false);
+cv.tabIndex = 0;
+cv.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open() } });
+
+// Music: the button shows only if music.mp3 exists next to this file.
+// Browsers block sound before a tap, so it starts on the guest's first touch.
+const bgm = document.getElementById('bgm'), mb = document.getElementById('music');
+function setMusic(on){ on ? bgm.play().catch(()=>{}) : bgm.pause();
+  mb.classList.toggle('on', on);
+  mb.setAttribute('aria-pressed', on); mb.setAttribute('aria-label', on ? 'Pause music' : 'Play music') }
+fetch('music.mp3',{method:'HEAD'}).then(r=>{ if(!r.ok) return; mb.hidden = false;
+  addEventListener('pointerdown', e=>{ if(e.target !== mb) setMusic(true) }, {once:true}) }).catch(()=>{});
+mb.onclick = ()=>setMusic(bgm.paused);
+
+// Envelope: opening it shows the card and, being a tap, is allowed to start the song
+const env = document.getElementById("env");
+env.onclick = ()=>{ env.classList.add("open"); document.body.classList.remove("sealed");
+  if(!mb.hidden) setMusic(true); setTimeout(()=>env.remove(), 1800) };
+
+// Falling flowers, leaves and butterflies
+const F = document.querySelector('.fall'), E = ['🌸','🌼','☘️','🦋','🌸','🌿'];
+for(let i=0;i<(innerWidth<641?7:14);i++){ const p = document.createElement('i'); p.textContent = E[i%E.length];
+  p.style.cssText = `left:${Math.random()*100}%;font-size:${12+Math.random()*16}px;animation-duration:${10+Math.random()*10}s;animation-delay:${-Math.random()*20}s`; F.append(p) }
+
+// Scroll reveal
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.target.classList.contains('card')) { if(e.intersectionRatio>=.2) e.target.classList.add('in'); else if(!e.isIntersecting) e.target.classList.remove('in') } else if(e.isIntersecting) e.target.classList.add('in') }),{threshold:[0,.1,.2]});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+</script>
+</body>
+</html>
