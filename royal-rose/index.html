@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aishwarya &amp; Salman - Wedding Invitation</title>
+<meta name="description" content="Wednesday, 13th January 2027 · St. Thomas Church, Bandra West, Mumbai">
+<meta property="og:title" content="Aishwarya & Salman Wedding Invitation">
+<meta property="og:description" content="Wednesday, 13th January 2027 · St. Thomas Church, Bandra West, Mumbai">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&family=Dancing+Script:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg1:#f9f0f2; --bg2:#f5e5e8; --box:#f1d6dc; --box-bd:#e6bcc6;
+  --wine:#9b273a; --wine-btn:#9b2337; --ink:#3b161e; --text:#764c54; --muted:#644047;
+  --cream:#f5e6e0; --rose:#d9a7a7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Lora',serif;color:var(--text);background:var(--bg1);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.sealed{overflow:hidden;height:100vh}
+section{position:relative;text-align:center;padding:76px 22px}
+.inner{max-width:560px;margin:0 auto}
+.alt{background:var(--bg2)}
+.base{background:var(--bg1)}
+.alt::before,.base::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+  background-image:radial-gradient(circle,rgba(155,39,58,.10) 1px,transparent 1.2px);background-size:22px 22px}
+section>*{position:relative}
+
+.ic{width:30px;height:30px;color:var(--wine);margin:0 auto 6px;display:block}
+.title{font-family:'Dancing Script',cursive;font-weight:400;font-size:44px;line-height:1.15;color:var(--wine)}
+.divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 26px;color:#c9788a}
+.divider::before,.divider::after{content:"";width:62px;height:1px;background:#d9a3ae}
+.divider span{font-size:11px}
+.sub{font-family:'Playfair Display',serif;font-weight:600;font-size:20px;color:var(--ink)}
+.body{font-size:16px;line-height:1.65;color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--wine-btn);color:#fdf7f8;text-decoration:none;border:0;cursor:pointer;
+  font:500 14px 'Lora',serif;padding:11px 22px;border-radius:6px;box-shadow:0 8px 18px rgba(155,35,55,.22)}
+.btn.pill{border-radius:99px;font-family:'Playfair Display',serif;font-weight:600;letter-spacing:.18em;font-size:15px;padding:13px 28px}
+
+/* ---------- ENVELOPE ---------- */
+#envelope{position:fixed;inset:0;z-index:60;overflow:hidden;background:#9c6566;transition:opacity .9s ease 1.3s, visibility 0s linear 2.2s}
+#envelope .paper,#envelope .flap{position:absolute;inset:0;background:var(--rose) url(art/envelope.jpg) center/cover no-repeat}
+#envelope.fallback .paper,#envelope.fallback .flap{background:linear-gradient(160deg,#e3b7b4,#d29d9b)}
+#envelope .paper{z-index:1}
+#envelope .flap{z-index:2;clip-path:polygon(0 0,100% 0,100% 28.5%,50% 56.5%,0 28.5%);transform-origin:top;transition:transform 1.2s cubic-bezier(.6,.05,.25,1)}
+#envelope.open .flap{transform:perspective(1600px) rotateX(178deg)}
+#envelope.open .paper{transition:transform 1.4s ease .4s;transform:translateY(8%)}
+#envelope.open{opacity:0;visibility:hidden}
+.seal{position:absolute;left:50%;top:56%;z-index:4;width:min(56vw,290px);aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:transparent;cursor:pointer;
+  transition:transform .6s ease, opacity .6s ease;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.04)}}
+.seal .disc{position:absolute;inset:0;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#f7e3a8,#ddb768 40%,#b8893c 72%,#8d6527);
+  box-shadow:0 10px 22px rgba(80,40,10,.45),inset 0 -6px 12px rgba(0,0,0,.25),inset 0 4px 10px rgba(255,255,255,.45)}
+.seal .disc::after{content:"";position:absolute;inset:9%;border-radius:50%;border:2px solid rgba(120,80,25,.55);box-shadow:inset 0 0 0 5px rgba(255,235,180,.25)}
+.seal img.disc{width:100%;height:100%;border-radius:0;background:none;box-shadow:none;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(90,40,30,.45))}
+.seal .label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(30px,9vw,48px);line-height:.92;color:#6f4b1a;
+  text-shadow:0 1px 0 rgba(255,240,200,.8),0 -1px 0 rgba(0,0,0,.22)}
+.seal .label i{font-style:normal;font-size:.5em;letter-spacing:.25em;margin:6px 0}
+#envelope.open .seal{animation:none;transform:translate(-50%,-50%) scale(.5);opacity:0}
+
+#music{position:fixed;right:16px;top:16px;z-index:70;width:40px;height:40px;border-radius:8px;border:0;background:var(--wine-btn);color:#fff;cursor:pointer;display:none;
+  align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+#music svg{width:20px;height:20px}
+
+/* ---------- HERO ---------- */
+#hero{min-height:100vh;padding:0;color:var(--cream);overflow:hidden;background:#141b30}
+#hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:url(art/hero-poster.jpg) center/cover no-repeat}
+#hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(10,14,30,.15),rgba(10,14,30,.35) 45%,rgba(10,14,30,.55))}
+.motes{position:absolute;inset:0;pointer-events:none;z-index:2}
+.motes i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;opacity:0;animation:mote linear infinite}
+@keyframes mote{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-55vh) translateX(20px);opacity:0}}
+.hero-in{position:relative;z-index:3;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px 60px}
+.hero-in>*{opacity:0;transform:translateY(18px)}
+body.opened .hero-in>*{animation:rise 1.1s ease forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.welcome{max-width:330px;font-family:'Italianno',cursive;font-size:29px;line-height:1.1;color:var(--cream);text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.heartline{display:flex;align-items:center;gap:10px;margin:14px 0 4px;font-size:12px}
+.heartline::before,.heartline::after{content:"";width:44px;height:1px;background:rgba(245,230,224,.6)}
+.cname{font-family:'Great Vibes',cursive;font-size:clamp(84px,25vw,128px);line-height:1.05;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.75)}
+.parent{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;line-height:1.35;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.amp{font-family:'Great Vibes',cursive;font-size:36px;color:rgba(245,230,224,.8);margin:14px 0 2px}
+.blessing{font-family:'Cormorant Garamond',serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px;margin-bottom:12px;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+
+#intro .body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:var(--muted)}
+
+/* ---------- SCRATCH ---------- */
+.scratch{position:relative;width:240px;height:224px;margin:0 auto 30px;touch-action:none}
+.scratch .under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:22px;
+  clip-path:path('M120 216 C 58 168 6 128 6 72 C 6 34 35 6 68 6 C 94 6 111 22 120 42 C 129 22 146 6 172 6 C 205 6 234 34 234 72 C 234 128 182 168 120 216 Z');
+  background:radial-gradient(circle at 50% 40%,#fff,#fbeef1)}
+.under .yi{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#913041}
+.under .dt{font-family:'Playfair Display',serif;font-weight:700;font-size:17px;color:var(--ink);margin-top:6px}
+.under .dy{font-size:14px;color:var(--text)}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+
+/* ---------- COUNTDOWN ---------- */
+.timer{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.timer>div{display:flex;flex-direction:column;align-items:center}
+.timer b{display:flex;align-items:center;justify-content:center;min-width:70px;height:70px;padding:0 8px;border-radius:8px;background:var(--box);border:1px solid var(--box-bd);
+  font-family:'Playfair Display',serif;font-weight:700;font-size:34px;color:#4a1822}
+.timer small{margin-top:10px;font-size:14px;letter-spacing:.05em;color:var(--text)}
+
+/* ---------- TIMELINE ---------- */
+.day{display:flex;align-items:center;gap:14px;justify-content:center;margin:28px 0 16px;font-family:'Playfair Display',serif;font-weight:600;letter-spacing:.14em;font-size:14px;color:#b0566a;text-transform:uppercase}
+.day::before,.day::after{content:"";flex:1;max-width:120px;height:1px;background:#e2b4bf}
+.row{display:grid;grid-template-columns:92px 1fr;text-align:left;max-width:380px;margin:0 auto 16px}
+.row .t{font-size:12px;font-weight:500;color:var(--muted);padding-top:4px;text-align:right;padding-right:14px;letter-spacing:.04em}
+.row .e{border-left:1px solid #e2b4bf;padding-left:14px}
+.row h4{font-family:'Playfair Display',serif;font-weight:600;font-size:18px;color:var(--wine)}
+.row p{font-size:13px;line-height:1.5;color:var(--text);margin-top:2px}
+
+/* ---------- VENUE ---------- */
+.addr{font-size:16px;color:var(--text);margin-top:8px;line-height:1.5}
+.map{width:100%;height:300px;border:0;border-radius:12px;margin:22px 0;box-shadow:0 10px 26px rgba(120,40,60,.15)}
+.vnote{font-family:'Playfair Display',serif;font-weight:600;font-size:15px;color:var(--wine);letter-spacing:.06em;margin-top:4px}
+
+/* ---------- RSVP ---------- */
+form{max-width:420px;margin:0 auto;text-align:left;display:grid;gap:14px}
+label{font-size:14px;color:var(--ink);font-weight:500}
+input,select,textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid #e2b4bf;border-radius:8px;background:#fff;font:15px 'Lora',serif;color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+form .btn{width:100%;justify-content:center;font-size:15px;padding:13px}
+.phones{margin-top:22px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.phones a{color:var(--wine);font-family:'Playfair Display',serif;font-weight:600;text-decoration:none;font-size:16px}
+
+/* ---------- CLOSING ---------- */
+.wave{width:100%;max-width:520px;height:40px;display:block;margin:0 auto;color:#d9a3ae}
+.closing{font-family:'Dancing Script',cursive;font-size:46px;line-height:1.15;color:var(--wine);margin:28px 0 10px}
+.closing-names{font-family:'Dancing Script',cursive;font-size:30px;color:#a05a68;margin-bottom:28px}
+footer{background:var(--bg1);text-align:center;padding:34px 20px 46px;border-top:1px solid #efd5db}
+footer .fn{font-family:'Dancing Script',cursive;font-size:30px;color:var(--wine)}
+footer p{font-size:14px;color:var(--text);margin-top:6px}
+footer a{color:#b8913e;text-decoration:none}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.rv.seen{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero-in>*{opacity:1;transform:none}}
+</style>
+</head>
+<body class="sealed">
+
+<div id="envelope">
+  <div class="paper"></div>
+  <div class="flap"></div>
+  <button class="seal" id="seal" aria-label="Tap to open the invitation">
+    <span class="disc"></span>
+    <span class="label">Tap<i>✦ to ✦</i>open</span>
+  </button>
+</div>
+
+<button id="music" aria-label="Play or pause music">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+</button>
+<audio id="song" src="../music.mp3" loop preload="none"></audio>
+
+<section id="hero">
+  <video class="bg" id="herovid" src="art/hero.mp4" poster="art/hero-poster.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="motes" id="motes"></div>
+  <div class="hero-in">
+    <p class="blessing" style="animation-delay:.2s">With the Blessings of God</p>
+    <p class="welcome" style="animation-delay:.5s">We cordially request your prayers and presence at the marriage of our daughter</p>
+    <div class="heartline" style="animation-delay:.8s">♥</div>
+    <div class="cname" style="animation-delay:1.1s">Aishwarya</div>
+    <p class="parent" style="animation-delay:1.4s">Aishwarya Rai<br>D/O Mrs. Sunita Rai &amp; Mr. Rajesh Rai</p>
+    <div class="amp" style="animation-delay:1.7s">&amp;</div>
+    <div class="cname" style="animation-delay:2s">Salman</div>
+    <p class="parent" style="animation-delay:2.3s">Salman Khan<br>S/O Mrs. Nirmala Khan &amp; Mr. Mahesh Khan</p>
+  </div>
+</section>
+
+<section id="intro" class="base"><div class="inner">
+  <p class="body rv">“So they are no longer two, but one. Therefore what God has joined together, let man not separate.”<br>
+    <span style="font-style:normal;font-family:'Playfair Display',serif;font-size:15px;letter-spacing:.12em;color:var(--wine)">Matthew 19:6</span></p>
+  <p class="body rv" style="margin-top:18px">We are honoured to welcome you to the wedding of Aishwarya &amp; Salman. As they begin their journey together in faith and love, we thank you for being part of this blessed occasion ❤</p>
+</div></section>
+
+<section id="reveal" class="alt"><div class="inner">
+  <h2 class="title rv">Scratch to Reveal</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <div class="scratch rv">
+    <div class="under"><span class="yi">You're Invited!</span><span class="dt">January 13, 2027</span><span class="dy">Wednesday</span><span class="dy">4:00 PM</span></div>
+    <canvas id="sc" width="480" height="448" aria-label="Scratch the heart to reveal the date"></canvas>
+  </div>
+  <a class="btn pill rv" id="cal" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v4M10 16h4"/></svg>
+    SAVE THE DATE</a>
+</div></section>
+
+<section id="countdown" class="base"><div class="inner">
+  <h2 class="title rv">Counting Down to Forever</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <div class="timer rv">
+    <div><b id="dd">0</b><small>DAYS</small></div><div><b id="hh">00</b><small>HOURS</small></div>
+    <div><b id="mm">00</b><small>MINUTES</small></div><div><b id="ss">00</b><small>SECONDS</small></div>
+  </div>
+</div></section>
+
+<section id="timeline" class="alt"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+  <h2 class="title rv">Program Timeline</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <div class="day rv">Wednesday, Jan 13, 2027</div>
+  <div class="row rv"><div class="t">4:00 PM</div><div class="e"><h4>Wedding Ceremony</h4><p>With the blessings of God and our loved ones, we invite you to witness us exchange our vows ❤<br>St. Thomas Church, Carter Road, Bandra West, Mumbai</p></div></div>
+  <div class="row rv"><div class="t">7:00 PM</div><div class="e"><h4>Cake Ceremony</h4><p>Stay and celebrate with us after the service.<br>Grand Celebration Banquet Hall, Bandra West</p></div></div>
+  <div class="row rv"><div class="t">8:00 PM</div><div class="e"><h4>Dinner</h4><p>Dinner and unforgettable memories.<br>Grand Celebration Banquet Hall, Bandra West</p></div></div>
+</div></section>
+
+<section id="venue" class="base"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+  <h2 class="title rv">Venue</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <div class="sub rv">St. Thomas Church</div>
+  <p class="addr rv">Carter Road, Bandra West, Mumbai</p>
+  <iframe class="map rv" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to St. Thomas Church"
+    src="https://maps.google.com/maps?q=St%20Thomas%20Church%20Carter%20Road%20Bandra%20West%20Mumbai&z=15&output=embed"></iframe>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=St+Thomas+Church+Carter+Road+Bandra+West+Mumbai">View on Google Maps</a>
+
+  <div class="sub rv" style="margin-top:54px">Grand Celebration Banquet Hall</div>
+  <p class="vnote rv">Cake Ceremony 7:00 PM · Dinner 8:00 PM</p>
+  <p class="addr rv">Hill Road, Bandra West, Mumbai 400050</p>
+  <iframe class="map rv" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Grand Celebration Banquet Hall"
+    src="https://maps.google.com/maps?q=Grand%20Celebration%20Banquet%20Hall%20Hill%20Road%20Bandra%20West%20Mumbai&z=15&output=embed"></iframe>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Grand+Celebration+Banquet+Hall+Hill+Road+Bandra+West+Mumbai">View on Google Maps</a>
+</div></section>
+
+<section id="pre" class="alt"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg>
+  <h2 class="title rv">Pre-Wedding Events</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <div class="day rv">Sunday &amp; Monday, Jan 10-11, 2027</div>
+  <div class="row rv"><div class="t">10-11 JAN</div><div class="e"><h4>Worship</h4><p>We begin our celebrations in prayer and thanksgiving.<br>At Our Residence</p></div></div>
+  <div class="row rv"><div class="t">10-11 JAN</div><div class="e"><h4>Haldi &amp; Sangeet</h4><p>Haldi, music, dance and beautiful family moments.<br>At Our Residence</p></div></div>
+  <div class="day rv">Tuesday, Jan 12, 2027</div>
+  <div class="row rv"><div class="t">12 JAN</div><div class="e"><h4>Mehendi Ceremony</h4><p>An evening of mehendi, music and joyful celebrations.<br>At Our Residence</p></div></div>
+  <p class="addr rv" style="margin-top:22px">Our Residence: 123, Rose Villa, Carter Road, Bandra West, Mumbai 400050</p>
+  <a class="btn rv" style="margin-top:16px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=123+Rose+Villa+Carter+Road+Bandra+West+Mumbai">View on Google Maps</a>
+</div></section>
+
+<section id="family" class="base"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg>
+  <h2 class="title rv">Awaiting Your Noble Presence</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <p class="sub rv">Mrs. Sunita Rai &amp; Mr. Rajesh Rai</p>
+  <p class="body rv">Parents of the Bride</p>
+  <p class="sub rv" style="margin-top:18px">Mrs. Nirmala Khan &amp; Mr. Mahesh Khan</p>
+  <p class="body rv">Parents of the Groom</p>
+  <p class="body rv" style="margin-top:22px">With love,<br><b style="color:var(--ink)">The Rai &amp; Khan Families</b></p>
+</div></section>
+
+<section id="from" class="alt"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+  <h2 class="title rv">A Cordial Invitation From</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <p class="body rv">123, Rose Villa, Carter Road,<br>Bandra West, Mumbai 400050</p>
+</div></section>
+
+<section id="rsvp" class="base"><div class="inner">
+  <svg class="ic rv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+  <h2 class="title rv">RSVP</h2>
+  <div class="divider rv"><span>♥</span></div>
+  <p class="body rv" style="margin-bottom:22px">All Relatives &amp; Friends</p>
+  <form id="rsvpForm" class="rv">
+    <label>Your Name*<input name="n" required></label>
+    <label>Will you be attending?*<select name="a" required><option value="">Select...</option><option>Yes, I'll be there!</option><option>Sorry, I can't make it</option></select></label>
+    <label>Your Message<textarea name="m"></textarea></label>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+  <div class="phones rv"><a href="tel:+919876543210">📞 98765 43210</a><a href="tel:+919876543211">📞 98765 43211</a><a href="tel:+919876543212">📞 98765 43212</a></div>
+</div></section>
+
+<section class="alt" style="padding:70px 22px"><div class="inner">
+  <svg class="wave rv" viewBox="0 0 520 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 22 C 80 6, 170 6, 260 20 S 440 36, 520 18"/><path d="M0 26 C 90 12, 170 12, 260 24 S 440 38, 520 22" opacity=".6"/>
+    <g fill="currentColor" stroke="none"><circle cx="64" cy="34" r="2.5"/><circle cx="128" cy="16" r="2.5"/><circle cx="192" cy="6" r="2.5"/><circle cx="256" cy="14" r="2.5"/><circle cx="320" cy="34" r="2.5"/><circle cx="384" cy="18" r="2.5"/><circle cx="448" cy="6" r="2.5"/></g></svg>
+  <p class="closing rv">We can't wait to celebrate with you!</p>
+  <p class="closing-names rv">Aishwarya &amp; Salman</p>
+  <svg class="wave rv" viewBox="0 0 520 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 18 C 80 34, 170 34, 260 20 S 440 4, 520 22"/><path d="M0 14 C 90 28, 170 28, 260 16 S 440 2, 520 18" opacity=".6"/>
+    <g fill="currentColor" stroke="none"><circle cx="64" cy="6" r="2.5"/><circle cx="128" cy="24" r="2.5"/><circle cx="192" cy="34" r="2.5"/><circle cx="256" cy="26" r="2.5"/><circle cx="320" cy="6" r="2.5"/><circle cx="384" cy="22" r="2.5"/><circle cx="448" cy="34" r="2.5"/></g></svg>
+</div></section>
+
+<footer>
+  <div class="fn">Aishwarya &amp; Salman</div>
+  <p>13th January 2027 · Mumbai</p>
+  <p><a target="_blank" rel="noopener" href="https://wa.me/910000000000?text=I%20loved%20this%20wedding%20invitation%2C%20I%20would%20like%20one%20too.">Crafted with 🤍 by Your Name</a></p>
+  <p style="font-size:12px;opacity:.6">Music: “Canon in D Major” by Kevin MacLeod (incompetech.com), CC BY 3.0</p>
+</footer>
+
+<script>
+const WEDDING = new Date('2027-01-13T16:00:00+05:30');
+const RSVP_TO = '919876543210';   // RSVP form opens WhatsApp to this number - put the family's number here
+
+const env = document.getElementById('envelope'), song = document.getElementById('song'), mb = document.getElementById('music');
+const probe = new Image(); probe.onerror = () => env.classList.add('fallback'); probe.src = 'art/envelope.jpg';
+// optional seal artwork: art/seal.png replaces the CSS gold disc when present
+const sealImg = new Image(); sealImg.onload = () => { sealImg.className = 'disc'; sealImg.alt = ''; document.querySelector('.seal .disc').replaceWith(sealImg); document.querySelector('.seal .label').remove(); }; sealImg.src = 'art/seal.png';
+function openCard(){ if (env.classList.contains('open')) return; env.classList.add('open'); document.body.classList.remove('sealed'); document.body.classList.add('opened'); document.getElementById('herovid').play().catch(() => {});
+  song.play().catch(() => {}).finally(() => { mb.style.display = 'flex'; }); }
+document.getElementById('seal').addEventListener('click', openCard);
+song.addEventListener('error', () => mb.style.display = 'none');
+mb.addEventListener('click', () => { song.paused ? song.play() : song.pause(); document.getElementById('w').style.opacity = song.paused ? 0 : 1; });
+
+const mo = document.getElementById('motes');
+for (let i = 0; i < 28; i++) { const m = document.createElement('i'); m.style.left = Math.random()*100 + '%'; m.style.top = 35 + Math.random()*65 + '%';
+  m.style.animationDuration = 6 + Math.random()*8 + 's'; m.style.animationDelay = -Math.random()*12 + 's'; mo.appendChild(m); }
+
+// scratch heart: pink glitter layer, fades out once ~88% is rubbed off
+(function(){
+  const c = document.getElementById('sc'), x = c.getContext('2d');
+  const heart = new Path2D('M120 216 C 58 168 6 128 6 72 C 6 34 35 6 68 6 C 94 6 111 22 120 42 C 129 22 146 6 172 6 C 205 6 234 34 234 72 C 234 128 182 168 120 216 Z');
+  x.scale(2, 2);
+  const g = x.createRadialGradient(110, 80, 10, 120, 110, 140); g.addColorStop(0, '#f6dbe2'); g.addColorStop(.45, '#d98c9f'); g.addColorStop(1, '#a8506a');
+  x.fillStyle = g; x.fill(heart); x.save(); x.clip(heart);
+  for (let i = 0; i < 2600; i++) { const r = Math.random(); x.fillStyle = r < .55 ? 'rgba(255,255,255,' + Math.random()*.9 + ')' : r < .85 ? 'rgba(120,30,55,' + Math.random()*.5 + ')' : 'rgba(255,220,230,.9)';
+    x.fillRect(Math.random()*240, Math.random()*224, Math.random()*1.6 + .3, Math.random()*1.6 + .3); }
+  x.restore(); x.strokeStyle = 'rgba(140,50,75,.5)'; x.lineWidth = 1; x.stroke(heart);
+  let down = false, done = false, n = 0;
+  const pt = e => { const r = c.getBoundingClientRect(), t = e.touches ? e.touches[0] : e; return [(t.clientX - r.left) * 240 / r.width, (t.clientY - r.top) * 224 / r.height]; };
+  function rub(e){ if (!down || done) return; e.preventDefault(); const [px, py] = pt(e);
+    x.globalCompositeOperation = 'destination-out'; x.beginPath(); x.arc(px, py, 20, 0, 7); x.fill();
+    if (++n % 10) return; const d = x.getImageData(0, 0, c.width, c.height).data; let left = 0, tot = 0;
+    for (let i = 3; i < d.length; i += 64) { tot++; if (d[i] > 0) left++; }
+    if (left < tot * .12) { done = true; c.style.transition = 'opacity .8s'; c.style.opacity = 0; } }
+  ['mousedown', 'touchstart'].forEach(ev => c.addEventListener(ev, e => { down = true; rub(e); }, {passive: false}));
+  ['mousemove', 'touchmove'].forEach(ev => c.addEventListener(ev, rub, {passive: false}));
+  ['mouseup', 'mouseleave', 'touchend'].forEach(ev => c.addEventListener(ev, () => down = false));
+})();
+
+const p2 = v => String(v).padStart(2, '0');
+function tick(){ const t = Math.max(0, WEDDING - Date.now()) / 1000;
+  dd.textContent = Math.floor(t / 86400); hh.textContent = p2(Math.floor(t % 86400 / 3600)); mm.textContent = p2(Math.floor(t % 3600 / 60)); ss.textContent = p2(Math.floor(t % 60)); }
+tick(); setInterval(tick, 1000);
+
+const f = d => d.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+document.getElementById('cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('Wedding of Aishwarya & Salman') +
+  '&dates=' + f(WEDDING) + '/' + f(new Date(WEDDING.getTime() + 5*3600e3)) + '&location=' + encodeURIComponent('St. Thomas Church, Carter Road, Bandra West, Mumbai');
+
+document.getElementById('rsvpForm').addEventListener('submit', e => { e.preventDefault(); const d = new FormData(e.target);
+  const msg = 'RSVP - Aishwarya & Salman wedding\nName: ' + d.get('n') + '\nAttending: ' + d.get('a') + (d.get('m') ? '\nMessage: ' + d.get('m') : '');
+  window.open('https://wa.me/' + RSVP_TO + '?text=' + encodeURIComponent(msg), '_blank'); });
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), {threshold: .15});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

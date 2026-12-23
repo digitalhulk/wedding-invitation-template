@@ -12,6 +12,18 @@ A free, elegant, **single-page wedding invitation website** — one plain `index
 
 > All names, dates, venues and phone numbers are **dummy sample data** (Salman & Aishwarya, Mumbai). Replace them with the real details before you share.
 
+## 🌹 New: Royal Rose design (`royal-rose/`)
+
+A second, richer design in its own folder: pink **embossed envelope with a gold wax seal**, a **moonlit archway hero with sheer curtains moving in the breeze** (looping video), glitter **scratch-to-reveal heart**, countdown, program timeline, venues with maps, pre-wedding events, and an **RSVP form that opens WhatsApp** with the guest's answer already typed.
+
+**🔗 Live demo → https://digitalhulk.github.io/wedding-invitation-template/royal-rose/**
+
+| Envelope | Hero | Countdown | Timeline |
+|---|---|---|---|
+| ![Royal Rose envelope](screenshots/royal-rose-envelope.jpg) | ![Royal Rose hero](screenshots/royal-rose-hero.jpg) | ![Royal Rose countdown](screenshots/royal-rose-countdown.jpg) | ![Royal Rose timeline](screenshots/royal-rose-timeline.jpg) |
+
+Customise it in `royal-rose/index.html`: names and parents in `#hero`, the date in `WEDDING` near the top of the `<script>`, the RSVP WhatsApp number in `RSVP_TO`, events in `#timeline` and `#pre`, venues and maps in `#venue`, phone numbers in `#rsvp`. Artwork lives in `royal-rose/art/` (`envelope.jpg`, `seal.png`, `hero.mp4` + `hero-poster.jpg`); swap any of them for your own. It plays the same Canon in D track from the repo root.
+
 ## ✨ Features
 
 - 💌 **Tap-to-open envelope** intro animation
@@ -67,7 +79,8 @@ This template ships with **no image files** — every background is a pure CSS g
 
 ```
 wedding-invitation-template/
-├── index.html      # the whole site (HTML + CSS + JS)
+├── index.html      # Classic design: the whole site (HTML + CSS + JS)
+├── royal-rose/     # Royal Rose design: index.html + art/ (envelope, seal, curtain video)
 ├── music.mp3       # background music (CC BY 3.0)
 ├── package.json
 ├── LICENSE
